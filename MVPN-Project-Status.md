@@ -1,0 +1,16 @@
+o Completing ProcessMvpnItem() code and associated tests (using mock agent)
+      -- Set source as nexthop
+      -- Mark flags to ResolvePath
+o Moving "index" allocation from RoutingInstanceMgr into BgpIfmapInstanceConfig
+      -- Feasibility, design and implementation details
+      -- Add this index + bgp_identifier as additional import route target
+o MVPN AFI exchange in BGP capability
+o Later on, unit tests for RouteReplicate() methods in MvpnTable
+
+My agenda is
+     -- Update design spec with all the changes discussed so far
+     -- Make sure the code is compilable so that Nikhil can pull
+     -- Discuss MVPN features and design in detail with Nikhil so that all
+        three of us are in the page wrt this feature
+     -- Submit at least the header file bgp_mvpn.h for code review to CI
+     -- Add unit tests to all code in bgp_mvpn.cc 
