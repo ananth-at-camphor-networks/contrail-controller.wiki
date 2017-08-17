@@ -18,7 +18,7 @@ o Unit tests for RouteReplicate() methods in MvpnTable
      
 o Update design spec with all the changes discussed so far
      
-    o [Design Spec](https://github.com/rombie/contrail-controller/blob/mvpn_spec/specs/bgp_mvpn.md)
+    [Design Spec](https://github.com/rombie/contrail-controller/blob/mvpn_spec/specs/bgp_mvpn.md)
 
 o Make sure the code is compilable so that Nikhil can pull
      
