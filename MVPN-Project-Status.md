@@ -26,6 +26,12 @@
 
 ## Unassigned
 
+-- Integration testing
+
+-- Interop testing
+
+-- Stress testing
+
 -- Introspect
 
 -- Debugs
