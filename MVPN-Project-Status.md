@@ -1,41 +1,45 @@
 ## Nikhil
-  -- Completing ProcessMvpnItem() code and associated tests (using mock agent)
+
+o Complete ProcessMvpnItem() code and associated tests (using mock agent)
       -- Set source as nexthop
       -- Mark flags to ResolvePath
 
-  -- Moving "index" allocation from RoutingInstanceMgr into BgpIfmapInstanceConfig
+o Move "index" allocation from RoutingInstanceMgr into BgpIfmapInstanceConfig
       -- Feasibility, design and implementation details
       -- Add this index + bgp_identifier as additional import route target
 
-  -- MVPN AFI exchange in BGP capability
+o MVPN AFI exchange in BGP capability
 
-  -- Unit tests for RouteReplicate() methods in MvpnTable
+o Unit tests for RouteReplicate() methods in MvpnTable
 
 ## Ananth
      
--- Update design spec with all the changes discussed so far
+o Update design spec with all the changes discussed so far
      
--- Make sure the code is compilable so that Nikhil can pull
+o Make sure the code is compilable so that Nikhil can pull
      
--- Discuss MVPN features and design in detail with Nikhil so that all
-        three of us are in the page wrt this feature
+o Discuss MVPN features and design in detail with Nikhil
      
--- Submit at least the header file bgp_mvpn.h for code review to CI
+o Submit at least the header file bgp_mvpn.h for code review to CI
      
--- Add unit tests to all code in bgp_mvpn.cc 
+o Add unit tests to all code in bgp_mvpn.cc 
 
 ## Unassigned
 
--- Integration testing
+o Cleanup using Lifetime manager
 
--- Interop testing
+o Configuration (MVPN enable/disable globally and/or per VN basis)
 
--- Stress testing
+o Integration testing
 
--- Introspect
+o Interop testing
 
--- Debugs
+o Stress testing
 
--- Traces
+o Introspect
 
--- Counters
+o Debugs
+
+o Traces
+
+o Counters
