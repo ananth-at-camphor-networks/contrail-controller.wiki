@@ -23,3 +23,13 @@
 -- Submit at least the header file bgp_mvpn.h for code review to CI
      
 -- Add unit tests to all code in bgp_mvpn.cc 
+
+## Shared
+
+-- Introspect
+
+-- Debugs
+
+-- Traces
+
+-- Counters
