@@ -1,8 +1,8 @@
 ## Nikhil
 
 o Complete ProcessMvpnItem() code and associated tests (using mock agent)
-      -- Set source as nexthop
-      -- Mark flags to ResolvePath
+      o Set source as nexthop
+      o Mark flags to ResolvePath
 
 o Move "index" allocation from RoutingInstanceMgr into BgpIfmapInstanceConfig
       -- Feasibility, design and implementation details
