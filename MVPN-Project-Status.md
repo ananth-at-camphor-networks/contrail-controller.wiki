@@ -12,9 +12,14 @@
   -- Unit tests for RouteReplicate() methods in MvpnTable
 
 ## Ananth
-     -- Update design spec with all the changes discussed so far
-     -- Make sure the code is compilable so that Nikhil can pull
-     -- Discuss MVPN features and design in detail with Nikhil so that all
+     
+-- Update design spec with all the changes discussed so far
+     
+-- Make sure the code is compilable so that Nikhil can pull
+     
+-- Discuss MVPN features and design in detail with Nikhil so that all
         three of us are in the page wrt this feature
-     -- Submit at least the header file bgp_mvpn.h for code review to CI
-     -- Add unit tests to all code in bgp_mvpn.cc 
+     
+-- Submit at least the header file bgp_mvpn.h for code review to CI
+     
+-- Add unit tests to all code in bgp_mvpn.cc 
