@@ -1,3 +1,4 @@
+## Nikhil
 o Completing ProcessMvpnItem() code and associated tests (using mock agent)
       -- Set source as nexthop
       -- Mark flags to ResolvePath
@@ -10,7 +11,7 @@ o MVPN AFI exchange in BGP capability
 
 o Later on, unit tests for RouteReplicate() methods in MvpnTable
 
-My agenda is
+## Ananth
      -- Update design spec with all the changes discussed so far
      -- Make sure the code is compilable so that Nikhil can pull
      -- Discuss MVPN features and design in detail with Nikhil so that all
